@@ -1,0 +1,19 @@
+body {
+    background: #1f3b2d;
+}
+.popupWindow {
+    display:flex;
+    background-color: white;
+    border: 3px;
+    width: 340px;
+    border-radius: 10px;
+}
+.btnActive {
+    background-color: #e0a526;
+}
+.popupWindowText {
+    color : green;
+}
+.popupWindowSubtext {
+    color: gray;
+}
