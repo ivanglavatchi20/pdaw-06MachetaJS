@@ -1,4 +1,5 @@
 body {
+    margin: 0;
     background: #1f3b2d;
     font-family: Arial, Helvetica, sans-serif;
 }
@@ -7,8 +8,13 @@ a {
     font: inherit;
     text-decoration: none;
 }
+.mainContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
 .popupWindow {
-    
     background-color: white;
     border: 3px;
     width: 340px;
@@ -32,17 +38,42 @@ a {
 }
 .counterBtn-inactive{
     background-color: #716f6f;
-    height: 20px;
+    height: 40px;
     border-radius:50%;
+}
+.counter{
+    font-size: 36px;
+    font-weight: bold;
+    color: #1f3b2d;
+}
+.counterRow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px; 
+    margin: 18px 0;
 }
 .minusBtn {
+    display: flex;
+    justify-content: center;
+    text-align: center;
     background-color: #716f6f;
-    height: 120px;
-    border-radius: 15px 50%;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    gap: 24px; 
+    margin: 18px 0;
 }
 .plusBtn {
+    display: flex;
+    justify-content: center;
     background-color: #e0a526 ;
-    border-radius:50%;
+    text-align: center;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    gap: 24px; 
+    margin: 18px 0;
 }
 .pretCarte{
     color: gray;
@@ -52,8 +83,11 @@ a {
     text-align: center;
 }
 .reset {
+    margin: 15px;
+    padding: 12px;
     text-align: center;
     color: #1f3b2d;
-    border: 3px #1f3b2d;
-    border-radius: #1f3b2d 50%;
+    border: 2px solid #1f3b2d;
+    border-radius: 8px;
+    font-weight: 500    ;
 }
