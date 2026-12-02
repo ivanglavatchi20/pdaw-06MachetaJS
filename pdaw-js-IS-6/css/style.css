@@ -32,15 +32,7 @@ a {
 .cartiInCosText{
     text-align: center;
 }
-.counterBtn-active {
-    background-color: #e0a526 ;
-    border-radius:50%;
-}
-.counterBtn-inactive{
-    background-color: #716f6f;
-    height: 40px;
-    border-radius:50%;
-}
+
 .counter{
     font-size: 36px;
     font-weight: bold;
@@ -54,10 +46,18 @@ a {
     margin: 18px 0;
 }
 .minusBtn {
+    /* display: flex;
+    justify-content: center;
+    text-align: center;
+    /* background-color: #716f6f; 
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    gap: 24px; 
+    margin: 18px 0;*/
     display: flex;
     justify-content: center;
     text-align: center;
-    background-color: #716f6f;
     height: 40px;
     width: 40px;
     border-radius: 50%;
@@ -67,7 +67,6 @@ a {
 .plusBtn {
     display: flex;
     justify-content: center;
-    background-color: #e0a526 ;
     text-align: center;
     height: 40px;
     width: 40px;
