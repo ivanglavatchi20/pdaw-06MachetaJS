@@ -1,8 +1,14 @@
 body {
     background: #1f3b2d;
+    font-family: Arial, Helvetica, sans-serif;
+}
+a {
+    color: inherit;
+    font: inherit;
+    text-decoration: none;
 }
 .popupWindow {
-    display:flex;
+    
     background-color: white;
     border: 3px;
     width: 340px;
@@ -12,8 +18,42 @@ body {
     background-color: #e0a526;
 }
 .popupWindowText {
-    color : green;
+    color : #1f3b2d;
 }
 .popupWindowSubtext {
     color: gray;
+}
+.cartiInCosText{
+    text-align: center;
+}
+.counterBtn-active {
+    background-color: #e0a526 ;
+    border-radius:50%;
+}
+.counterBtn-inactive{
+    background-color: #716f6f;
+    height: 20px;
+    border-radius:50%;
+}
+.minusBtn {
+    background-color: #716f6f;
+    height: 120px;
+    border-radius: 15px 50%;
+}
+.plusBtn {
+    background-color: #e0a526 ;
+    border-radius:50%;
+}
+.pretCarte{
+    color: gray;
+    text-align: center;
+}
+.total {
+    text-align: center;
+}
+.reset {
+    text-align: center;
+    color: #1f3b2d;
+    border: 3px #1f3b2d;
+    border-radius: #1f3b2d 50%;
 }
